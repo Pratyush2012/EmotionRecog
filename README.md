@@ -114,4 +114,6 @@ Speaker-Independent Accuracy (GroupKFold, 2 folds):
 
 - Deploy as a lightweight inference script
 
+- Deploy a web app using react as front-end
+
 
