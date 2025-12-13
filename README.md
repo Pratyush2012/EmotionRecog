@@ -25,7 +25,7 @@ The goal is not to maximize headline accuracy, but to build a robust and honest 
 - Speakers: 2 (OAF, YAF)
 
 - Emotions:
-  - angry, disgust, fear, happy, neutral, sad, surprise/suprised
+  - angry, disgust, fear, happy, neutral, sad, surprise
 
 - Samples: ~5600 audio clips (WAV)
 
@@ -81,7 +81,7 @@ This representation reduces overfitting compared to flattening full MFCC time ma
 
 Speaker-Independent Accuracy (GroupKFold, 2 folds):
 
-- Mean accuracy: ~55%
+- Mean accuracy: ~57%
 
 - Chance level (7 classes): ~14%
 
